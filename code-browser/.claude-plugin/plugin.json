@@ -1,0 +1,19 @@
+{
+  "name": "code-browser",
+  "version": "0.1.0",
+  "description": "Pane that browses the project's files with syntax highlighting; click a symbol to jump to its definition, with back and forward, an outline, usages, and go-to-file search",
+  "userConfig": {
+    "autoOpen": {
+      "type": "boolean",
+      "title": "Open the pane at session start",
+      "description": "Opens the code browser when a session starts, instead of waiting for /browse",
+      "default": false
+    },
+    "columns": {
+      "type": "number",
+      "title": "Preferred pane width (columns)",
+      "description": "How wide the pane asks to be when docked beside the conversation",
+      "default": 130
+    }
+  }
+}
