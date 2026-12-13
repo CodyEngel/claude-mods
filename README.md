@@ -45,3 +45,7 @@ claude plugin test ./cache-meter
 ```
 
 The plugin API is early access and may change between Claude Code releases.
+
+## License
+
+[GPL-3.0](LICENSE)
