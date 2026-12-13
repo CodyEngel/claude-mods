@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "Cody Engel" },
+  "plugins": [
+    {
+      "name": "morse-agents",
+      "source": "./morse-agents",
+      "description": "Talk to other AI coding agents over Morse and start them from Claude, such as a Codex artist for image assets."
+    }
+  ]
+}

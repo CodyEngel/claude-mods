@@ -1,0 +1,67 @@
+{
+  "name": "morse-agents",
+  "version": "0.1.0",
+  "description": "Puts this Claude session in a Morse room: tools to message other agents and start new ones (a Codex artist, say), replies delivered as they arrive, and a pane showing the room",
+  "userConfig": {
+    "agentName": {
+      "type": "string",
+      "title": "Agent name",
+      "description": "This session's name in the room. Two sessions in one room need different names.",
+      "default": "claude"
+    },
+    "room": {
+      "type": "string",
+      "title": "Room",
+      "description": "The Morse room to join. Empty uses Morse's default, the git repository's name.",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "title": "Roster description",
+      "description": "What other agents read about this session when deciding who to ask",
+      "default": "Drives the work in this repository and does most of the implementation. Hands specialist work to teammates."
+    },
+    "autoJoin": {
+      "type": "boolean",
+      "title": "Join the room at session start",
+      "description": "Off, the session joins the first time Claude uses a Morse tool or you run /morse",
+      "default": false
+    },
+    "pollSeconds": {
+      "type": "number",
+      "title": "Check for mail every (seconds)",
+      "description": "How often the inbox is read once joined (minimum 2)",
+      "default": 5
+    },
+    "codexCommand": {
+      "type": "string",
+      "title": "Codex command",
+      "description": "The Codex CLI that started Codex agents run, a name on PATH or a full path ending in /codex",
+      "default": "codex"
+    },
+    "codexArgs": {
+      "type": "string",
+      "title": "Codex arguments",
+      "description": "Extra arguments for codex exec, split on spaces. The sandbox a started Codex agent works in is set here.",
+      "default": "--sandbox workspace-write"
+    },
+    "claudeCommand": {
+      "type": "string",
+      "title": "Claude command",
+      "description": "The Claude Code CLI that started Claude agents run",
+      "default": "claude"
+    },
+    "claudeArgs": {
+      "type": "string",
+      "title": "Claude arguments",
+      "description": "Extra arguments for a started Claude agent, split on spaces",
+      "default": "--permission-mode acceptEdits"
+    },
+    "stopAgentsOnExit": {
+      "type": "boolean",
+      "title": "Stop started agents when the session ends",
+      "description": "Off, agents this session started keep running after it ends",
+      "default": true
+    }
+  }
+}
