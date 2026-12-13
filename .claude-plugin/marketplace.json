@@ -3,9 +3,24 @@
   "owner": { "name": "Cody Engel" },
   "plugins": [
     {
+      "name": "cache-meter",
+      "source": "./cache-meter",
+      "description": "Band above the prompt showing prompt-cache time left, context used, and a Compact button"
+    },
+    {
+      "name": "code-browser",
+      "source": "./code-browser",
+      "description": "Pane that browses the project's files with syntax highlighting; click a symbol to jump to its definition, with back and forward, an outline, usages, and go-to-file search"
+    },
+    {
       "name": "morse-agents",
       "source": "./morse-agents",
       "description": "Talk to other AI coding agents over Morse and start them from Claude, such as a Codex artist for image assets."
+    },
+    {
+      "name": "pr-monitor",
+      "source": "./pr-monitor",
+      "description": "Pane that monitors a repository's open pull requests, merges the ones you mark when they're green, and asks Claude to resolve conflicts in an order that avoids new ones"
     }
   ]
 }

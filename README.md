@@ -11,9 +11,9 @@ Mods for [Claude Code](https://claude.com/claude-code): plugins of function hook
 | [pr-monitor](pr-monitor) | A pane listing the repository's open pull requests. Tick the ones to watch to see checks, review state and which other watched branches they conflict with. Mark any **Auto-merge when green** and it merges them one at a time, least-conflicting first, and asks Claude to resolve conflicts (in a temporary worktree, merging rather than rebasing, keeping out of files other watched PRs touch) once nothing else is about to land. |
 | [morse-agents](morse-agents) | Puts the session in a [Morse](https://morse-ai.com) room. Claude gets tools to message other agents and to start new ones as headless sessions (a Codex **artist** for image assets, with a role the mod ships), and their replies are delivered to Claude as they arrive, so it never parks in a wait. `/morse` joins the room and opens a pane of who is there and what was said. Needs `morse` on your PATH (`npm install -g morse-ai`) and a Claude Code that has the `tool.run` hook (2.1.345 does, 2.1.317 does not). |
 
-## Installing morse-agents
+## Installing a mod
 
-At the prompt of a terminal session:
+At the prompt of a terminal session, with the mod's name from the table above:
 
 ```
 /plugin install morse-agents --marketplace CodyEngel/claude-mods
@@ -27,7 +27,7 @@ claude plugin install morse-agents --marketplace CodyEngel/claude-mods
 
 In the desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `CodyEngel/claude-mods`, then **Add plugin**.
 
-It needs [`morse`](https://morse-ai.com) on your `PATH`, and `codex` for the artist.
+`morse-agents` needs [`morse`](https://morse-ai.com) on your `PATH`, and `codex` for the artist. `pr-monitor` needs `gh`.
 
 ## Using a mod
 
