@@ -1,6 +1,7 @@
 {
   "name": "morse-agents",
   "version": "0.1.0",
+  "license": "GPL-3.0-only",
   "description": "Puts this Claude session in a Morse room: tools to message other agents and start new ones (a Codex artist, say), replies delivered as they arrive, and a pane showing the room",
   "userConfig": {
     "agentName": {

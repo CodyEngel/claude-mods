@@ -1,6 +1,7 @@
 {
   "name": "code-browser",
   "version": "0.1.0",
+  "license": "GPL-3.0-only",
   "description": "Pane that browses the project's files with syntax highlighting; click a symbol to jump to its definition, with back and forward, an outline, usages, and go-to-file search",
   "userConfig": {
     "autoOpen": {
